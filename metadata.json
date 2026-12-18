@@ -1,0 +1,8 @@
+{
+  "name": "Remix Nikolkamatic",
+  "description": "Nikolkamatic — A cozy, tactile iPad-first digital coloring studio personalized for Niky with editable mood themes, pressure-sensitive brushes, Stay-in-Lines masking, infinite page generator, ASMR sounds, and time-lapse replay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
